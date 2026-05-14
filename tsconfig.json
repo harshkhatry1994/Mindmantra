@@ -1,0 +1,10 @@
+{
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["./frontend/src/*"],
+      "@tanstack/*": ["./frontend/node_modules/@tanstack/*"]
+    }
+  },
+  "exclude": ["node_modules", "backend"]
+}
